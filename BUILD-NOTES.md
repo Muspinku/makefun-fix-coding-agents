@@ -9,6 +9,7 @@
 ## Repo
 
 - **URL:** https://github.com/Muspinku/makefun-fix-coding-agents
+- **Commit SHA (full):** adfabd80aa216dcd417acf2c76e9cb64455e0d5f
 - **Branch:** main
 - **Files:** main.ts, README.md, LICENSE (MIT, Copyright (c) 2026 Muspinku), .makefun/owner.json, .gitignore (out/), AUDIT.md, BUILD-NOTES.md, screenshots/entry-card.png
 
